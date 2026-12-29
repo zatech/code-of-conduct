@@ -247,7 +247,7 @@ As with divisive content, we deliberately do not codify exactly what is and isn'
 
 #### Undisclosed AI-written messages (slop)
 
-Many community members are heavy users of LLMs. That said, while we might talk a lot _about_ LLMs and agents, we generally do not use LLMs to write what we post as messages on ZATech. This is especially true for 
+Many community members are heavy users of LLMs. That said, while we might talk a lot _about_ LLMs and agents, we generally do not use LLMs to write what we post as messages on ZATech. This is especially true for:
 
 * Longer messages, no one wants to read a wall of slop where the poster is asking for more effort from the reader than they put into creating it
 * Any messages that could also be classified as the above forms of discouraged or unacceptable content
@@ -262,7 +262,7 @@ In some cases, it's OK to share LLM-generated content, usually when explicitly d
 > >
 > which matches my experience
 
-Or when pointing out something interesting about the response itself
+Or when pointing out something interesting about the response itself:
 
 > I asked Claude how many Rs are in strawberry and it said
 > >
@@ -270,7 +270,7 @@ Or when pointing out something interesting about the response itself
 > >
 > I've seen 2,3,4 and similar answers but this is the first time I've seen it get something that wrong
 
-Remember, most people have access to LLMs, so responding to a question with 
+Remember, most people have access to LLMs, so responding to a question with:
 
 > No idea but here's what Claude said:
 > >
