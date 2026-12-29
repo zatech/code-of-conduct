@@ -152,6 +152,7 @@ People who repeatedly engage in conversations in the following topics might be b
 * NSFW content
 * Self promotional content
 * Personal insults and vulgar language
+* Undisclosed AI-generated messages (slop)
 
 Examples and more information about each of these is given below.
 
@@ -243,6 +244,40 @@ When deciding whether or not a message should be removed, we consider the follow
 * is your message commercial or intended to lead to some monetary value somehow (buying, selling, signups to commercial products, including fremium ones, surveys on behalf of brands, etc)? We are more lenient, for example, on academic or non-profit surveys than on commercial ones.
 
 As with divisive content, we deliberately do not codify exactly what is and isn't permitted around promotional messages as it just leads to bad actors finding loopholes and wasting our time. The admin team will use their discretion to remove promotional messages. If you aren't sure if your message will be classified as promotional, feel free to ask before posting.
+
+#### Undisclosed AI-written messages (slop)
+
+Many community members are heavy users of LLMs. That said, while we might talk a lot _about_ LLMs and agents, we generally do not use LLMs to write what we post as messages on ZATech. This is especially true for:
+
+* Longer messages, no one wants to read a wall of slop where the poster is asking for more effort from the reader than they put into creating it
+* Any messages that could also be classified as the above forms of discouraged or unacceptable content
+
+We're very aware that AI is a huge multiplier, so when considering whether a piece of content is unacceptable or discouraged we will also take into account if it is AI generated, and moderate more strictly in cases where we believe that it is. Specifically the overlap between LLMs and marketing or 'extracting value' is discouraged. If you're trying to sell something, build an audience, or get eyeballs/attention in any way and your agent is giving you text to post on ZATech, it's likely discouraged or unacceptable.
+
+In some cases, it's OK to share LLM-generated content, usually when explicitly disclosed. E.g. when answering a question that you have expertise in: 
+
+> In my experience, fooing the bar is a good thing to do here. Here's an excerpt from my conversation with Claude that I agree with
+> >
+> > You should always foo the bar
+> >
+> which matches my experience
+
+Or when pointing out something interesting about the response itself:
+
+> I asked Claude how many Rs are in strawberry and it said
+> >
+> > There are over 9000 Rs in the word Strawberry
+> >
+> I've seen 2,3,4 and similar answers but this is the first time I've seen it get something that wrong
+
+Remember, most people have access to LLMs, so responding to a question with:
+
+> No idea but here's what Claude said:
+> >
+> > You should always foo the bar
+> >
+
+Or any other form of being a 'meat proxy' between who you're talking to and your agent is also generally discouraged.
 
 ## Consequences
 
